@@ -1,0 +1,44 @@
+{
+  "tracks": [
+    {
+      "team": "Support",
+      "course": "Customer Care Basics",
+      "enrolled": 24,
+      "completed": 21,
+      "hours": 6,
+      "due_days": 12
+    },
+    {
+      "team": "Sales",
+      "course": "Product Playbook",
+      "enrolled": 18,
+      "completed": 9,
+      "hours": 8,
+      "due_days": 4
+    },
+    {
+      "team": "Operations",
+      "course": "Workplace Safety",
+      "enrolled": 32,
+      "completed": 30,
+      "hours": 4,
+      "due_days": 20
+    },
+    {
+      "team": "Engineering",
+      "course": "Secure Coding",
+      "enrolled": 15,
+      "completed": 6,
+      "hours": 10,
+      "due_days": 3
+    },
+    {
+      "team": "People",
+      "course": "Inclusive Hiring",
+      "enrolled": 10,
+      "completed": 10,
+      "hours": 3,
+      "due_days": 30
+    }
+  ]
+}
