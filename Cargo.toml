@@ -1,0 +1,17 @@
+[package]
+name = "ara1275"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1275 Internal Training Manager - local internal training tracks, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1275"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1275"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
